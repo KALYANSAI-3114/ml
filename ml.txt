@@ -1,0 +1,45 @@
+Machine Learning :
+
+Machine Learning is teaching a computer using examples so it can make predictions or decisions on new data without 
+being explicitly programmed for every situation.
+
+
+Machine Learning Flow:
+
+1.Problem Statement & Business Understanding
+    ->Define objective, success metrics, constraints.
+2.Data Collection
+    ->Gather data from databases, APIs, files, etc.
+3.Data Understanding
+    ->Understand features, target variable, data types, distributions.
+4.Data Cleaning / Data Preprocessing
+    ->Handle missing values, duplicates, outliers, incorrect data.
+5.Exploratory Data Analysis (EDA)
+    ->Find patterns, correlations, trends, anomalies.
+6.Feature Engineering
+    ->Create new features, encoding, scaling, transformations.
+7.Train-Test Split
+    ->Split data into training, validation, and test sets.
+8.Model Selection
+    ->Choose suitable algorithms.
+9.Model Training
+    ->Train models on training data.
+10.Hyperparameter Tuning
+    ->Grid Search, Random Search, Bayesian Optimization.
+11.Model Evaluation
+    ->Accuracy, Precision, Recall, F1-Score, ROC-AUC, RMSE, etc.
+12.Deployment
+    ->Flask, FastAPI, Streamlit, cloud deployment.
+13.Monitoring & Maintenance
+    ->Monitor performance, retrain when data drifts.
+
+
+Data Understanding and Data Cleaning 
+
+
+Prerequists:
+Numpy - For mathematical computation
+Pandas - For understanding the data and perform operations on data
+Matplotlib,seaborn for visualization
+scikit-learn - For ML
+
