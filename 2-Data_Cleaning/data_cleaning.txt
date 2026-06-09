@@ -1,0 +1,63 @@
+Data Cleaning :
+Data Cleaning is the process of detecting and correcting inaccurate, incomplete, duplicate, or 
+inconsistent data to improve data quality before analysis or machine learning.
+
+Data Cleaning focuses on:
+
+Handling missing values
+Removing duplicates
+Fixing incorrect data
+Handling outliers
+Correcting data types
+Removing irrelevant columns
+
+Missing Values: 
+
+Handling Techniques:
+
+1.Remove Missing values:
+    Condition : if the dataset is very large and the missing values are very small in number.
+
+2.Mean Imputation:
+    Replace the missing values with the mean of that columns
+
+    code : 
+    df ['Column_Name'] = df['Column_Name'].fillna(df['Column_Name'].mean())
+
+3. Median Imputation : 
+    Replace the missing values with the median of that columns
+
+    code :
+    df ['Column_Name'] = df['Column_Name'].fillna(df['Column_Name'].median())
+
+4. Mode Imputation : 
+    Replace the missing values with the mode of that columns
+
+    code : 
+    df ['Column_Name'] = df['Column_Name'].fillna(df['Column_Name'].mode()[0])
+
+
+When to use mean median mode :
+
+
+                    Missing Values
+                           │
+                           ▼
+                Is the column Numerical?
+                     /             \
+                   Yes              No
+                   │                │
+                   ▼                ▼
+          Check for Outliers      Mode
+               /     \
+             Yes      No
+             │        │
+             ▼        ▼
+          Median     Mean
+
+
+Easy Trick:
+
+Numerical + No Outliers      → Mean
+Numerical + Outliers         → Median
+Categorical                 → Mode
